@@ -33,6 +33,9 @@ li{
 .between{
     justify-content: space-between;
 }
+.gap-2{
+    gap: 2rem;
+}
 .gap-3{
     gap: 3rem;
 }
@@ -56,8 +59,18 @@ li{
     font-weight: bold;
     color: var(--gold-finger);
 }
-
-
+.btn{
+    display: inline-block;
+    padding: .9rem 2rem;
+    background: var(--gold-finger);
+    border-radius: 1rem;
+    font-size: 1.1rem;
+    color: var(--pure-white);
+    box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+}
+.btn:hover{
+    background: var(--lead);
+}
 
 
 
