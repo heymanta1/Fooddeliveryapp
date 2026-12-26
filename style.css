@@ -71,6 +71,28 @@ li{
 .btn:hover{
     background: var(--lead);
 }
+.cart-icon{
+    color: var(--lead);
+    font-size: 1.3rem;
+    position: relative;
+
+}
+.cart-icon .cart-value{
+    position: absolute;
+    top: 50%;
+    right: -10px;
+    font-size: .85rem;
+    width: 20px;
+    aspect-ratio: 1;
+    border-radius: 100vw;
+    background: var(--gold-finger);
+    text-align: center;
+    line-height: 20px;
+}
+.desktop-action .hamburger{
+    font-size: 1.5rem;
+    display: none;
+}
 
 
 
@@ -88,3 +110,11 @@ li{
 
 
 /* MEDIA QUERY */
+@media screen and (max-width:780px){
+    .navlist{
+        display: none;
+    }
+    .desktop-action .hamburger{
+        display: block;
+    }
+}
