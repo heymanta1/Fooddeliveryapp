@@ -26,6 +26,7 @@ a{
 .flex{
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
 }
 li{
     list-style: none;
@@ -73,6 +74,7 @@ img{
     font-size: 1.1rem;
     color: var(--pure-white);
     box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+    transition: .3s ease-in-out;
 }
 .btn:hover{
     background: var(--lead);
@@ -127,6 +129,27 @@ p{
     color: grey;
     line-height: 1.8rem;
     font-weight: 400;
+}
+.para{
+    margin-block: 2rem;
+    max-width: 550px;
+}
+.social-icon{
+    background: var(--hint-yellow);
+    width: 3rem;
+    aspect-ratio: 1;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    text-align: center;
+    line-height: 3rem;
+    box-shadow: rgba(0, 0, 0, 0.1) 0 2px 1px;
+    transition: .3s ease-in-out;
+
+}
+.social-icon:hover{
+    background: var(--lead);
+    color: var(--pure-white);
+
 }
 
 
