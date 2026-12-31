@@ -52,6 +52,9 @@ img{
     margin: auto;
     display: block;
 }
+.p-top{
+    padding: 10rem;
+}
 
 
 
@@ -115,6 +118,7 @@ img{
 .content,
 .image-container{
     flex: 1;
+    flex-basis: 300px;
 }
 h1{
     font-size: 5.6vw;
@@ -165,6 +169,7 @@ p{
 
 /* MEDIA QUERY */
 @media screen and (max-width:780px){
+    /* HEADER STYLING  */
     .navlist{
         display: none;
     }
@@ -194,4 +199,17 @@ p{
         left: 50%;
         transform: translateX(-50%);
     }
+        /* SECTION STYLING */
+        h1{
+            font-size: 3.6rem;
+        }
+        .content {
+            padding-top: 3rem;
+        }
+        .gap-2{
+            gap: 1.4rem;
+        }
+        .gap-4{
+            gap: 4rem;
+        }
 }
